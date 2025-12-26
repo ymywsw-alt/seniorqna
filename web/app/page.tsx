@@ -1,9 +1,10 @@
+'use client'; // 이 한 줄이 서버에게 '대화형 페이지'임을 알려주는 스위치입니다.
+
 import React from 'react';
 
 export default function SeniorQnAMain() {
   return (
     <div style={{ backgroundColor: '#f0f4f8', minHeight: '100vh', padding: '20px', fontFamily: 'sans-serif' }}>
-      {/* 헤더: 대표님의 지역인 충주와 성함을 활용한 친화 전략 */}
       <header style={{ textAlign: 'center', marginBottom: '40px' }}>
         <h1 style={{ color: '#004a99', fontSize: '2.5rem' }}>시니어 Q&A</h1>
         <p style={{ fontSize: '1.2rem', color: '#333' }}>
@@ -12,7 +13,6 @@ export default function SeniorQnAMain() {
         </p>
       </header>
 
-      {/* 메인: 수익화의 늪으로 안내하는 강력한 유입 도구 */}
       <main style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: '#fff', padding: '30px', borderRadius: '20px', boxShadow: '0 4px 15px rgba(0,0,0,0.1)' }}>
         <h2 style={{ textAlign: 'center', color: '#ff6600', marginBottom: '25px' }}>
           💰 놓치고 있는 내 지원금 확인하기
@@ -32,7 +32,6 @@ export default function SeniorQnAMain() {
         </div>
       </main>
 
-      {/* 하단: 안정적 수익 창출을 위한 제휴 마케팅 영역 */}
       <section style={{ maxWidth: '600px', margin: '40px auto', textAlign: 'center' }}>
         <p style={{ color: '#004a99', fontWeight: 'bold' }}>[맞춤형 건강 추천]</p>
         <div style={{ backgroundColor: '#e8f0fe', padding: '15px', borderRadius: '10px', marginTop: '10px' }}>
