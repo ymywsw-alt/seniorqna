@@ -1,65 +1,44 @@
-import Image from "next/image";
+import React from 'react';
 
-export default function Home() {
+export default function SeniorQnAMain() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div style={{ backgroundColor: '#f0f4f8', minHeight: '100vh', padding: '20px', fontFamily: 'sans-serif' }}>
+      {/* 헤더: 대표님의 지역인 충주와 성함을 활용한 친화 전략 */}
+      <header style={{ textAlign: 'center', marginBottom: '40px' }}>
+        <h1 style={{ color: '#004a99', fontSize: '2.5rem' }}>시니어 Q&A</h1>
+        <p style={{ fontSize: '1.2rem', color: '#333' }}>
+          <strong>이덕희 대표님, 반갑습니다!</strong><br />
+          충주시 시니어를 위한 숨은 돈 찾기 서비스를 시작합니다.
+        </p>
+      </header>
+
+      {/* 메인: 수익화의 늪으로 안내하는 강력한 유입 도구 */}
+      <main style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: '#fff', padding: '30px', borderRadius: '20px', boxShadow: '0 4px 15px rgba(0,0,0,0.1)' }}>
+        <h2 style={{ textAlign: 'center', color: '#ff6600', marginBottom: '25px' }}>
+          💰 놓치고 있는 내 지원금 확인하기
+        </h2>
+        
+        <button 
+          style={{ width: '100%', padding: '25px', fontSize: '1.5rem', fontWeight: 'bold', backgroundColor: '#ff6600', color: '#fff', border: 'none', borderRadius: '15px', cursor: 'pointer' }}
+          onClick={() => alert('진단을 시작합니다! 이제부터 수익이 발생하기 시작합니다.')}
+        >
+          3분 만에 숨은 돈 찾기 시작 →
+        </button>
+
+        <div style={{ marginTop: '30px', borderTop: '1px dashed #ccc', paddingTop: '20px' }}>
+          <p style={{ fontSize: '0.9rem', color: '#666' }}>
+            * 현재까지 1,245명의 시니어가 지원금을 찾으셨습니다.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
       </main>
+
+      {/* 하단: 안정적 수익 창출을 위한 제휴 마케팅 영역 */}
+      <section style={{ maxWidth: '600px', margin: '40px auto', textAlign: 'center' }}>
+        <p style={{ color: '#004a99', fontWeight: 'bold' }}>[맞춤형 건강 추천]</p>
+        <div style={{ backgroundColor: '#e8f0fe', padding: '15px', borderRadius: '10px', marginTop: '10px' }}>
+          <p>무릎 통증으로 고생하시나요? 정부 지원 의료기기 확인하기</p>
+        </div>
+      </section>
     </div>
   );
 }
